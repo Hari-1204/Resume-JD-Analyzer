@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 // Change this if your backend runs on a different port or is deployed elsewhere
-const API_URL = "http://localhost:5000";
+const API_URL = "https://resume-jd-analyzer-au7z.onrender.com";
 
 function App() {
   const [resumeFile, setResumeFile] = useState(null);
