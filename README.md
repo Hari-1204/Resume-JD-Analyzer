@@ -1,6 +1,6 @@
 # Resume ↔ Job Description Match Analyzer
 
-A full-stack tool that compares a resume (PDF) against a job description and returns a match score, matched/missing keywords, and improvement suggestions — powered by an LLM.
+A full-stack tool that compares a resume (PDF) against a job description and returns a match score, matched/missing keywords, and improvement suggestions  powered by an LLM.
 
 **Stack:** React (Vite) + Node.js/Express + Groq API (Llama 3.3)
 
